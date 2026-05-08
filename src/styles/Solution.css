@@ -1,0 +1,66 @@
+.solutions-page {
+  min-height: 100vh;
+  background: #0a0f1c;
+  padding: 140px 80px;
+  color: white;
+}
+
+.solutions-header {
+  text-align: center;
+  max-width: 850px;
+  margin: 0 auto 80px;
+}
+
+.solutions-label {
+  color: #00bcd4;
+  font-size: 14px;
+  letter-spacing: 2px;
+  font-weight: 600;
+}
+
+.solutions-header h1 {
+  font-size: 50px;
+  margin: 20px 0;
+}
+
+.solutions-header p {
+  color: #c5c5c5;
+  font-size: 18px;
+  line-height: 1.8;
+}
+
+.solutions-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 35px;
+}
+
+.solution-card {
+  background: rgba(255,255,255,0.04);
+  border-radius: 20px;
+  overflow: hidden;
+  transition: 0.3s ease;
+  border: 1px solid rgba(255,255,255,0.05);
+}
+
+.solution-card:hover {
+  transform: translateY(-10px);
+  border-color: #00bcd4;
+}
+
+.solution-card img {
+  width: 100%;
+  display: block;
+}
+
+.solution-card h3 {
+  padding: 25px 25px 10px;
+  color: #00bcd4;
+  font-size: 24px;
+}
+
+.solution-card p {
+  padding: 0 25px 25px;
+  color: #c5c5c5;
+  line-height: 1.7;
+}
